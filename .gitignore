@@ -1,0 +1,29 @@
+# Rust build output
+/target
+**/*.rs.bk
+*.pdb
+
+# Note: Cargo.lock IS committed on purpose — this workspace ships binaries.
+
+# Editor / backup files
+*.swp
+*.swo
+*~
+.refactor-backup/
+**/.refactor-backup/
+
+# IDEs
+/.vscode/
+/.idea/
+/.vs/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Local config / secrets (do not commit pairing passphrases or keys)
+*.local.toml
